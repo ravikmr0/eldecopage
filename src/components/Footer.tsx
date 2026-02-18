@@ -3,12 +3,12 @@ import { Phone, MessageCircle, Calendar } from 'lucide-react';
 
 export default function Footer() {
   return (
-    <footer className="bg-luxury-dark border-t border-luxury-gold/20 py-8 px-6">
+    <footer className="bg-luxury-dark border-t border-luxury-gold/20 py-6 px-6">
       <div className="max-w-6xl mx-auto">
         {/* Main Footer Content */}
-        <div className="mb-6">
+        <div className="mb-4">
           {/* Project Info */}
-          <div className="text-center mb-6">
+          <div className="text-center mb-4">
             <h3 className="text-2xl font-display text-white mb-2">
               7 Peaks – Oxyrich Residency
             </h3>
@@ -21,7 +21,7 @@ export default function Footer() {
           </div>
 
           {/* Action Buttons */}
-          <div className="flex flex-col sm:flex-row gap-4 justify-center items-center mb-6">
+          <div className="flex flex-col sm:flex-row gap-3 justify-center items-center mb-4">
             <a
               href="tel:+919999999999"
               className="flex items-center gap-2 px-6 py-3 bg-luxury-gold text-luxury-dark font-semibold rounded-lg hover:shadow-lg transition-all"
@@ -46,7 +46,7 @@ export default function Footer() {
         </div>
 
         {/* Divider */}
-        <div className="border-t border-luxury-gold/20 py-4"></div>
+        <div className="border-t border-luxury-gold/20 py-3"></div>
 
         {/* Bottom Section */}
         <div className="text-center">

@@ -129,18 +129,18 @@ export default function FeatureGrid() {
       <div className="absolute top-0 left-1/4 w-[600px] h-[600px] rounded-full bg-luxury-gold/[0.03] blur-3xl pointer-events-none" />
       <div className="absolute bottom-0 right-1/4 w-[500px] h-[500px] rounded-full bg-emerald-500/[0.03] blur-3xl pointer-events-none" />
 
-      <div className="relative z-10 py-16 md:py-24 px-6 md:px-8">
+      <div className="relative z-10 py-10 md:py-14 px-6 md:px-8">
         <div className="max-w-7xl mx-auto">
           {/* Section Heading */}
           <div
-            className={`text-center mb-12 md:mb-16 transition-all duration-1000 ${
+            className={`text-center mb-8 md:mb-10 transition-all duration-1000 ${
               inView ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'
             }`}
           >
-            <span className="inline-block px-5 py-2 mb-4 rounded-full bg-luxury-gold/10 border border-luxury-gold/30 text-luxury-gold text-xs font-semibold tracking-[0.25em] uppercase">
+            <span className="inline-block px-5 py-2 mb-3 rounded-full bg-luxury-gold/10 border border-luxury-gold/30 text-luxury-gold text-xs font-semibold tracking-[0.25em] uppercase">
               Our Projects
             </span>
-            <h2 className="text-4xl md:text-5xl lg:text-6xl font-display text-white leading-[1.05] mb-4">
+            <h2 className="text-4xl md:text-5xl lg:text-6xl font-display text-white leading-[1.05] mb-3">
               Premium{' '}
               <span className="bg-gradient-to-r from-luxury-gold via-yellow-300 to-luxury-gold bg-clip-text text-transparent">
                 Residences
@@ -150,7 +150,7 @@ export default function FeatureGrid() {
               Discover our curated portfolio of luxury living spaces, designed
               for those who appreciate the finest things in life.
             </p>
-            <div className="mt-5 flex items-center justify-center gap-3">
+            <div className="mt-4 flex items-center justify-center gap-3">
               <div className="w-12 h-[2px] bg-gradient-to-r from-transparent to-luxury-gold" />
               <div className="w-2 h-2 rounded-full bg-luxury-gold" />
               <div className="w-12 h-[2px] bg-gradient-to-l from-transparent to-luxury-gold" />
@@ -197,7 +197,7 @@ export default function FeatureGrid() {
 
           {/* Bottom CTA */}
           <div
-            className={`text-center mt-12 md:mt-16 transition-all duration-1000 delay-700 ${
+            className={`text-center mt-8 md:mt-10 transition-all duration-1000 delay-700 ${
               inView ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'
             }`}
           >
@@ -217,7 +217,7 @@ export default function FeatureGrid() {
                 />
               </svg>
             </button>
-            <p className="text-gray-500 text-sm tracking-widest uppercase mt-6">
+            <p className="text-gray-500 text-sm tracking-widest uppercase mt-4">
               Building Dreams Since 1985
             </p>
           </div>
