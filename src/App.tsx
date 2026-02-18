@@ -16,12 +16,12 @@ function App() {
   };
 
   return (
-    <div className="bg-luxury-cream">
+    <div className="bg-green-900">
       <HeroSection onCTA={scrollToForm} />
       <FeatureGrid />
       <LeadCapture id="lead-capture" />
       <Footer />
-      <StickyButton onClick={scrollToForm} />
+      <StickyButton />
       <FloatingWhatsApp />
     </div>
   );
