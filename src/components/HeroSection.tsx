@@ -6,7 +6,7 @@ interface HeroSectionProps {
 
 export default function HeroSection({ onCTA }: HeroSectionProps) {
   return (
-    <section className="relative w-full min-h-[85vh] flex items-center justify-center overflow-hidden">
+    <section className="relative w-full min-h-[75vh] flex items-center justify-center overflow-hidden">
       {/* Background Image with Overlay */}
       <div className="absolute inset-0">
         <img
@@ -19,7 +19,7 @@ export default function HeroSection({ onCTA }: HeroSectionProps) {
 
       {/* Content */}
       <div className="relative z-10 max-w-4xl mx-auto px-6 text-center">
-        <div className="space-y-4 animate-fade-in">
+        <div className="space-y-3 animate-fade-in">
           {/* Logo/Brand */}
           <div className="inline-block px-4 py-2 bg-luxury-gold/20 rounded-full border border-luxury-gold/40">
             <span className="text-luxury-gold text-sm font-semibold tracking-wider">LUXURY LIVING</span>
@@ -49,7 +49,7 @@ export default function HeroSection({ onCTA }: HeroSectionProps) {
           </div>
 
           {/* CTA Buttons */}
-          <div className="flex flex-col sm:flex-row gap-4 justify-center items-center pt-5">
+          <div className="flex flex-col sm:flex-row gap-3 justify-center items-center pt-3">
             <button
               onClick={onCTA}
               className="btn-primary bg-luxury-gold hover:bg-luxury-gold text-luxury-dark shadow-2xl"
@@ -62,14 +62,14 @@ export default function HeroSection({ onCTA }: HeroSectionProps) {
           </div>
 
           {/* Urgency Text */}
-          <p className="text-luxury-gold animate-pulse pt-2 font-semibold">
+          <p className="text-luxury-gold animate-pulse pt-1 font-semibold">
             Limited Units Available
           </p>
         </div>
       </div>
 
       {/* Scroll Indicator */}
-      <div className="absolute bottom-8 left-1/2 -translate-x-1/2 z-10 animate-bounce">
+      <div className="absolute bottom-5 left-1/2 -translate-x-1/2 z-10 animate-bounce">
         <div className="flex flex-col items-center gap-2">
           <span className="text-luxury-gold-light text-sm">Scroll to explore</span>
           <svg className="w-6 h-6 text-luxury-gold-light" fill="none" stroke="currentColor" viewBox="0 0 24 24">

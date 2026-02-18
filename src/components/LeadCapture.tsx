@@ -33,22 +33,22 @@ export default function LeadCapture({ id }: LeadCaptureProps) {
   };
 
   return (
-    <section id={id} className="py-12 md:py-16 px-6 bg-luxury-dark">
+    <section id={id} className="py-10 md:py-14 px-6 bg-luxury-dark">
       <div className="max-w-3xl mx-auto">
         {/* Heading */}
-        <div className="text-center mb-8">
-          <h2 className="text-4xl md:text-5xl font-display text-white mb-3">
+        <div className="text-center mb-6">
+          <h2 className="text-4xl md:text-5xl font-display text-white mb-2">
             Book a Private Site Visit
           </h2>
           <p className="text-xl text-luxury-gold-light">
             Get Floor Plans, Price Details & Exclusive Offers
           </p>
-          <div className="w-16 h-1 bg-luxury-gold mx-auto mt-4"></div>
+          <div className="w-16 h-1 bg-luxury-gold mx-auto mt-3"></div>
         </div>
 
         {/* Form */}
-        <form onSubmit={handleSubmit} className="bg-white rounded-3xl p-6 md:p-10 shadow-2xl">
-          <div className="space-y-5">
+        <form onSubmit={handleSubmit} className="bg-white rounded-3xl p-6 md:p-8 shadow-2xl">
+          <div className="space-y-4">
             {/* Full Name */}
             <div>
               <label className="block text-luxury-dark font-semibold mb-2">Full Name</label>
@@ -142,7 +142,7 @@ export default function LeadCapture({ id }: LeadCaptureProps) {
             {/* Submit Button */}
             <button
               type="submit"
-              className="w-full btn-primary bg-luxury-gold text-luxury-dark font-bold text-lg py-3 flex items-center justify-center gap-2 mt-6"
+              className="w-full btn-primary bg-luxury-gold text-luxury-dark font-bold text-lg py-3 flex items-center justify-center gap-2 mt-4"
             >
               <Send className="w-5 h-5" />
               Get Best Price Now
