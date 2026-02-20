@@ -28,19 +28,19 @@ export default function AmenitiesSection() {
   const [hoveredIndex, setHoveredIndex] = useState<number | null>(null);
 
   return (
-    <section className="py-10 md:py-14 px-6 bg-luxury-dark">
+    <section className="py-8 md:py-12 px-6 bg-white">
       <div className="max-w-6xl mx-auto">
         {/* Heading */}
-        <div className="text-center mb-8">
-          <h2 className="text-5xl md:text-6xl text-white font-display mb-3">
+        <div className="text-center mb-6">
+          <h2 className="text-5xl md:text-6xl text-gray-900 font-display mb-3">
             Experience Resort-Style Living
           </h2>
-          <p className="text-luxury-gold-light text-lg">Amenities designed for ultimate comfort</p>
+          <p className="text-gray-600 text-lg">Amenities designed for ultimate comfort</p>
           <div className="w-20 h-1 bg-luxury-gold mx-auto mt-4"></div>
         </div>
 
         {/* Image Grid */}
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-5 mb-8">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4 mb-6">
           {amenities.map((item, index) => (
             <div
               key={index}
@@ -75,8 +75,8 @@ export default function AmenitiesSection() {
         </div>
 
         {/* Highlights */}
-        <div className="bg-luxury-green/10 rounded-2xl p-6 md:p-8 border border-luxury-gold/20">
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-6">
+        <div className="bg-luxury-gold/10 rounded-2xl p-5 md:p-6 border border-luxury-gold/20">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-4">
             {[
               '✔ 4 Resort-Style Pools',
               '✔ Viv AC Indoor Comfort',
@@ -86,7 +86,7 @@ export default function AmenitiesSection() {
             ].map((item, idx) => (
               <div key={idx} className="flex items-center gap-3">
                 <span className="text-luxury-gold text-lg">•</span>
-                <span className="text-luxury-gold-light font-medium">{item.slice(2)}</span>
+                <span className="text-gray-700 font-medium">{item.slice(2)}</span>
               </div>
             ))}
           </div>

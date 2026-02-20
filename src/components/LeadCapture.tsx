@@ -33,25 +33,25 @@ export default function LeadCapture({ id }: LeadCaptureProps) {
   };
 
   return (
-    <section id={id} className="py-10 md:py-14 px-6 bg-luxury-dark">
-      <div className="max-w-3xl mx-auto">
+    <section id={id} className="pt-6 pb-8 md:pt-8 md:pb-10 px-6 bg-white">
+      <div className="max-w-2xl mx-auto">
         {/* Heading */}
-        <div className="text-center mb-6">
-          <h2 className="text-4xl md:text-5xl font-display text-white mb-2">
-            Book a Private Site Visit
+        <div className="text-center mb-4">
+          <h2 className="text-3xl md:text-4xl font-display text-gray-900 mb-2">
+            Book Your Site Visit
           </h2>
-          <p className="text-xl text-luxury-gold-light">
+          <p className="text-lg md:text-xl text-gray-600">
             Get Floor Plans, Price Details & Exclusive Offers
           </p>
           <div className="w-16 h-1 bg-luxury-gold mx-auto mt-3"></div>
         </div>
 
         {/* Form */}
-        <form onSubmit={handleSubmit} className="bg-white rounded-3xl p-6 md:p-8 shadow-2xl">
-          <div className="space-y-4">
+        <form onSubmit={handleSubmit} className="bg-white rounded-2xl p-4 md:p-6 shadow-xl border border-luxury-gold/15">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-4 md:gap-5">
             {/* Full Name */}
             <div>
-              <label className="block text-luxury-dark font-semibold mb-2">Full Name</label>
+              <label className="block text-luxury-dark font-semibold mb-1.5 text-sm">Full Name</label>
               <input
                 type="text"
                 name="fullName"
@@ -59,13 +59,13 @@ export default function LeadCapture({ id }: LeadCaptureProps) {
                 onChange={handleChange}
                 required
                 placeholder="Enter your name"
-                className="w-full px-5 py-3 border-2 border-luxury-gold/20 rounded-lg focus:border-luxury-gold focus:outline-none transition-colors"
+                className="w-full px-4 py-2.5 border border-luxury-gold/25 rounded-lg focus:border-luxury-gold focus:outline-none transition-colors"
               />
             </div>
 
             {/* Mobile Number */}
             <div>
-              <label className="block text-luxury-dark font-semibold mb-2">Mobile Number</label>
+              <label className="block text-luxury-dark font-semibold mb-1.5 text-sm">Mobile Number</label>
               <input
                 type="tel"
                 name="mobileNumber"
@@ -73,13 +73,13 @@ export default function LeadCapture({ id }: LeadCaptureProps) {
                 onChange={handleChange}
                 required
                 placeholder="10-digit mobile number"
-                className="w-full px-5 py-3 border-2 border-luxury-gold/20 rounded-lg focus:border-luxury-gold focus:outline-none transition-colors"
+                className="w-full px-4 py-2.5 border border-luxury-gold/25 rounded-lg focus:border-luxury-gold focus:outline-none transition-colors"
               />
             </div>
 
             {/* Email */}
             <div>
-              <label className="block text-luxury-dark font-semibold mb-2">Email Address</label>
+              <label className="block text-luxury-dark font-semibold mb-1.5 text-sm">Email Address</label>
               <input
                 type="email"
                 name="email"
@@ -87,32 +87,29 @@ export default function LeadCapture({ id }: LeadCaptureProps) {
                 onChange={handleChange}
                 required
                 placeholder="your.email@example.com"
-                className="w-full px-5 py-3 border-2 border-luxury-gold/20 rounded-lg focus:border-luxury-gold focus:outline-none transition-colors"
+                className="w-full px-4 py-2.5 border border-luxury-gold/25 rounded-lg focus:border-luxury-gold focus:outline-none transition-colors"
               />
             </div>
 
             {/* Budget Range */}
             <div>
-              <label className="block text-luxury-dark font-semibold mb-2">Budget Range</label>
+              <label className="block text-luxury-dark font-semibold mb-1.5 text-sm">Budget Range</label>
               <select
                 name="budgetRange"
                 value={formData.budgetRange}
                 onChange={handleChange}
                 required
-                className="w-full px-5 py-3 border-2 border-luxury-gold/20 rounded-lg focus:border-luxury-gold focus:outline-none transition-colors"
+                className="w-full px-4 py-2.5 border border-luxury-gold/25 rounded-lg focus:border-luxury-gold focus:outline-none transition-colors"
               >
                 <option value="">Select your budget range</option>
-                <option value="50L-1Cr">50L - 1 Crore</option>
-                <option value="1Cr-1.5Cr">1 - 1.5 Crore</option>
-                <option value="1.5Cr-2Cr">1.5 - 2 Crore</option>
-                <option value="2Cr-3Cr">2 - 3 Crore</option>
-                <option value="3Cr+">3 Crore+</option>
+                <option value="2Cr-3Cr">2 - 3 Cr*</option>
+                <option value="3Cr+">3 Cr* Above</option>
               </select>
             </div>
 
             {/* Preferred Configuration */}
-            <div>
-              <label className="block text-luxury-dark font-semibold mb-2">Preferred Configuration</label>
+            <div className="md:col-span-2">
+              <label className="block text-luxury-dark font-semibold mb-1.5 text-sm">Preferred Configuration</label>
               <div className="flex gap-4">
                 <label className="flex items-center">
                   <input
@@ -123,7 +120,7 @@ export default function LeadCapture({ id }: LeadCaptureProps) {
                     onChange={handleChange}
                     className="mr-2 w-4 h-4 accent-luxury-gold"
                   />
-                  <span className="text-luxury-dark">3 BHK</span>
+                  <span className="text-luxury-dark text-sm">3 BHK</span>
                 </label>
                 <label className="flex items-center">
                   <input
@@ -134,30 +131,32 @@ export default function LeadCapture({ id }: LeadCaptureProps) {
                     onChange={handleChange}
                     className="mr-2 w-4 h-4 accent-luxury-gold"
                   />
-                  <span className="text-luxury-dark">4 BHK</span>
+                  <span className="text-luxury-dark text-sm">4 BHK</span>
                 </label>
               </div>
             </div>
 
             {/* Submit Button */}
-            <button
-              type="submit"
-              className="w-full btn-primary bg-luxury-gold text-luxury-dark font-bold text-lg py-3 flex items-center justify-center gap-2 mt-4"
-            >
-              <Send className="w-5 h-5" />
-              Get Best Price Now
-            </button>
+            <div className="md:col-span-2">
+              <button
+                type="submit"
+                className="w-full btn-primary bg-luxury-gold text-luxury-dark font-bold text-base py-2.5 flex items-center justify-center gap-2 mt-1"
+              >
+                <Send className="w-5 h-5" />
+                Get Best Price Now
+              </button>
 
-            {/* Privacy Text */}
-            <p className="text-center text-gray-600 text-sm">
-              🔒 <span className="font-semibold">100% Privacy.</span> No Spam. Instant Call Back.
-            </p>
+              {/* Privacy Text */}
+              <p className="text-center text-gray-600 text-xs mt-2">
+                Privacy assured. No spam. Instant call back.
+              </p>
+            </div>
           </div>
 
           {/* Success Message */}
           {submitted && (
-            <div className="mt-6 p-4 bg-luxury-green-light border-2 border-luxury-green rounded-lg text-luxury-dark text-center font-semibold animate-fade-in">
-              ✓ Thank you! We'll contact you soon.
+            <div className="mt-4 p-3 bg-luxury-green-light border border-luxury-green rounded-lg text-luxury-dark text-center font-semibold animate-fade-in">
+              Thank you. We will contact you soon.
             </div>
           )}
         </form>

@@ -2,79 +2,87 @@ import React from 'react';
 
 interface HeroSectionProps {
   onCTA: () => void;
+  onBestPrice: () => void;
 }
 
-export default function HeroSection({ onCTA }: HeroSectionProps) {
+export default function HeroSection({ onCTA, onBestPrice }: HeroSectionProps) {
   return (
-    <section className="relative w-full min-h-[75vh] flex items-center justify-center overflow-hidden">
-      {/* Background Image with Overlay */}
-      <div className="absolute inset-0">
-        <img
-          src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=1600&q=60&auto=format"
-          alt="Luxury Green Views"
-          className="w-full h-full object-cover"
-        />
-        <div className="absolute inset-0 bg-black/40"></div>
-      </div>
+    <section className="relative w-full overflow-hidden bg-white">
+      <div className="max-w-7xl mx-auto px-6 md:px-8 py-8 md:py-12">
+        <div className="grid grid-cols-1 lg:grid-cols-5 gap-6 lg:gap-8 items-center">
+          {/* Left Content */}
+          <div className="space-y-4 animate-fade-in lg:col-span-2">
+            <div className="inline-flex items-center gap-2 rounded-full border border-[#0b4a2a]/20 bg-gradient-to-r from-[#0b4a2a] to-[#1f6a3f] px-4 py-1.5 text-xs uppercase tracking-[0.3em] text-white shadow-md">
+              <span className="inline-block h-2 w-2 rounded-full bg-[#f4c96b] shadow-[0_0_8px_rgba(244,201,107,0.8)]" />
+              Upcoming 
+            </div>
+            <div>
+              <p className="text-2xl md:text-3xl font-bold tracking-wide text-green-800">
+                ELDECO 7 PEAKS
+              </p>
+              <p className="text-gray-600">By Eldeco Group</p>
+            </div>
 
-      {/* Content */}
-      <div className="relative z-10 max-w-4xl mx-auto px-6 text-center">
-        <div className="space-y-3 animate-fade-in">
-          {/* Logo/Brand */}
-          <div className="inline-block px-4 py-2 bg-luxury-gold/20 rounded-full border border-luxury-gold/40">
-            <span className="text-luxury-gold text-sm font-semibold tracking-wider">LUXURY LIVING</span>
+            <div className="flex items-center gap-2 text-gray-700">
+              <span className="text-sm uppercase tracking-widest text-gray-500">Location</span>
+              <span className="text-lg font-medium">At Omicron, Greater Noida</span>
+            </div>
+
+            <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-[#0e5132] text-white text-sm font-semibold tracking-wide">
+              Best Discount, Prelaunch Offers
+            </div>
+
+            <div className="rounded-2xl bg-[#0b4a2a] text-white p-4 md:p-5 shadow-lg">
+              <ul className="space-y-2 text-sm md:text-base">
+                <li>Spread across 7.5 acres with 7 iconic towers + 30 floors</li>
+                <li>Low-Density Living – Only 4 Apartments Per Floor</li>
+                <li>7 Peaks of the World | 4-Side Open Diagonal Tower</li>
+                <li> Unobstructed skyline views(low-rise plots)</li>
+                <li> 100% apartments facing green belts</li>
+                <li>RERA Approved: UPRERAPRJ106523/01/2026</li>
+              </ul>
+            </div>
+
+            <div className="space-y-2">
+              <p className="text-lg font-semibold text-gray-900">
+                VRV Air Conditioned 3 & 4 BHK
+              </p>
+              <p className="text-gray-600">Luxury Apartments & Penthouses</p>
+            </div>
+
+            <div className="flex items-end gap-3">
+              <span className="text-3xl md:text-4xl font-bold text-[#b08a2e]">Rs. 2.19* Cr</span>
+              <span className="text-gray-600">onward</span>
+            </div>
+
+            <div className="flex flex-col sm:flex-row gap-3 items-start sm:items-center">
+              <button
+                onClick={onCTA}
+                className="btn-primary bg-luxury-gold hover:bg-luxury-gold text-luxury-dark shadow-2xl"
+              >
+                Enquire Now
+              </button>
+              <button
+                type="button"
+                onClick={onBestPrice}
+                className="btn-secondary border-luxury-gold text-luxury-dark hover:bg-luxury-gold/10"
+              >
+                Get Best Price
+              </button>
+            </div>
           </div>
 
-          {/* Main Heading */}
-          <h1 className="text-5xl md:text-7xl text-white font-display leading-tight">
-            7 Peaks
-            <br />
-            <span className="text-luxury-gold">Oxyrich Residency</span>
-          </h1>
-
-          {/* Tagline */}
-          <p className="text-xl md:text-2xl text-luxury-gold-light font-light max-w-2xl mx-auto">
-            Not Just a Home. A Privileged Green Lifestyle.
-          </p>
-
-          {/* Subheading */}
-          <p className="text-lg text-gray-200 max-w-xl mx-auto">
-            Where luxury meets clean air, open skies & lasting value.
-          </p>
-
-          {/* Location */}
-          <div className="flex items-center justify-center gap-2 text-luxury-gold-light">
-            <span>📍</span>
-            <span className="text-lg">Sector Omicron, Greater Noida</span>
+          {/* Right Image */}
+          <div className="relative lg:col-span-3">
+            <div className="absolute -inset-3 bg-gradient-to-br from-[#f1e3b0] to-transparent blur-2xl opacity-70" />
+            <div className="relative rounded-[32px] overflow-hidden shadow-2xl">
+              <img
+                src="/exterior/v1.jpg"
+                alt="Eldeco 7 Peaks towers at sunset"
+                className="w-full h-[340px] sm:h-[420px] lg:h-[540px] object-cover scale-[1.09]"
+              />
+            </div>
           </div>
-
-          {/* CTA Buttons */}
-          <div className="flex flex-col sm:flex-row gap-3 justify-center items-center pt-3">
-            <button
-              onClick={onCTA}
-              className="btn-primary bg-luxury-gold hover:bg-luxury-gold text-luxury-dark shadow-2xl"
-            >
-              Get Best Price Now
-            </button>
-            <button className="btn-secondary border-luxury-gold-light text-luxury-gold-light hover:bg-luxury-gold-light/10">
-              Schedule Site Visit
-            </button>
-          </div>
-
-          {/* Urgency Text */}
-          <p className="text-luxury-gold animate-pulse pt-1 font-semibold">
-            Limited Units Available
-          </p>
-        </div>
-      </div>
-
-      {/* Scroll Indicator */}
-      <div className="absolute bottom-5 left-1/2 -translate-x-1/2 z-10 animate-bounce">
-        <div className="flex flex-col items-center gap-2">
-          <span className="text-luxury-gold-light text-sm">Scroll to explore</span>
-          <svg className="w-6 h-6 text-luxury-gold-light" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-            <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 14l-7 7m0 0l-7-7m7 7V3" />
-          </svg>
         </div>
       </div>
     </section>

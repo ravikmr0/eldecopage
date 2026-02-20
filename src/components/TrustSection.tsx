@@ -26,10 +26,10 @@ const trustBadges = [
 
 export default function TrustSection() {
   return (
-    <section className="py-10 md:py-14 px-6 bg-luxury-cream">
+    <section className="py-8 md:py-12 px-6 bg-white">
       <div className="max-w-6xl mx-auto">
         {/* Heading */}
-        <div className="text-center mb-8">
+        <div className="text-center mb-6">
           <h2 className="text-5xl md:text-6xl text-luxury-dark font-display mb-3">
             Why Choose 7 Peaks?
           </h2>
@@ -38,7 +38,7 @@ export default function TrustSection() {
         </div>
 
         {/* Trust Badges */}
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 mb-8">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-5 mb-6">
           {trustBadges.map((badge, index) => {
             const Icon = badge.icon;
             return (
@@ -59,8 +59,8 @@ export default function TrustSection() {
         </div>
 
         {/* Key Points */}
-        <div className="bg-luxury-dark rounded-2xl p-8 md:p-10">
-          <h3 className="text-2xl md:text-3xl font-display text-white mb-5">
+        <div className="bg-white rounded-2xl p-6 md:p-8 border border-luxury-gold/20 shadow-lg">
+          <h3 className="text-2xl md:text-3xl font-display text-gray-900 mb-5">
             Why Eldeco is Different
           </h3>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-5">
@@ -75,8 +75,8 @@ export default function TrustSection() {
                   <CheckCircle className="w-6 h-6 text-luxury-gold mt-1" />
                 </div>
                 <div>
-                  <h4 className="text-white font-semibold mb-1">{point.title}</h4>
-                  <p className="text-luxury-gold-light/80 text-sm">{point.desc}</p>
+                  <h4 className="text-gray-900 font-semibold mb-1">{point.title}</h4>
+                  <p className="text-gray-600 text-sm">{point.desc}</p>
                 </div>
               </div>
             ))}
